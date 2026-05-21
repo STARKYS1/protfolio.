@@ -1,0 +1,270 @@
+/* إعدادات تصفير الهوامش والخطوط العامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at 20% 30%, #ebd7ff 0%, #c4b5fd 40%, #a5b4fc 80%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+/* الحاوية الرئيسية الشبيهة بالشاشة المتكاملة */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.1));
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+/* --- شريط التنقل العلوي --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 10px 24px;
+    border-radius: 50px;
+    direction: ltr;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 20px;
+    color: #4c1d95;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4b5563;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.nav-links a:hover {
+    color: #1e1b4b;
+    transform: translateY(-2px);
+}
+
+/* 🔘 زر التسجيل (البنفسجي) - إضاءة واضحة متزنة */
+.btn-signup {
+    background: #7c3aed;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); 
+}
+
+.btn-signup:hover {
+    background: #6d28d9;
+    transform: translateY(-3px);
+    border-color: #a78bfa;
+    /* توهج بنفسجي ثلاثي الطبقات لبروز مثالي على الخلفية الفاتحة */
+    box-shadow: 0 10px 25px rgba(109, 40, 217, 0.4), 
+                0 0 15px rgba(124, 58, 237, 0.6), 
+                0 0 30px rgba(167, 139, 250, 0.3);
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.6); /* إضاءة خفيفة للنص */
+}
+
+.btn-signup:active {
+    transform: translateY(0) scale(0.95);
+    box-shadow: 0 2px 5px rgba(109, 40, 217, 0.3);
+}
+
+/* --- القسم الرئيسي (Hero) --- */
+.hero-section {
+    text-align: center;
+    padding: 80px 20px;
+    position: relative;
+}
+
+.main-title {
+    font-size: 56px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #5c5577;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* أزرار التشغيل */
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 60px;
+}
+
+/* 🔘 الزر الأساسي (الأبيض) - إضاءة النيون الأنيقة */
+.btn-primary {
+    background: #ffffff;
+    color: #4c1d95;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 14px;
+    font-weight: 600;
+    font-size: 15px;
+    border: 1px solid transparent;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.btn-primary:hover { 
+    transform: translateY(-4px);
+    border-color: rgba(124, 58, 237, 0.3);
+    /* توهج يدمج الأبيض النقي مع طيف بنفسجي خفيف ليظهر بوضوح فوق الخلفية الفاتحة */
+    box-shadow: 0 15px 30px rgba(124, 58, 237, 0.2), 
+                0 0 20px rgba(255, 255, 255, 1), 
+                0 0 25px rgba(167, 139, 250, 0.5);
+    text-shadow: 0 0 5px rgba(124, 58, 237, 0.2);
+}
+
+.btn-primary:active {
+    transform: translateY(1px) scale(0.97);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* 🔘 الزر الثانوي (الزجاجي الشفاف) - إضاءة الحواف النيون */
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 14px;
+    font-weight: 600;
+    font-size: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(5px);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.btn-secondary:hover { 
+    background: rgba(255, 255, 255, 0.3); 
+    border-color: rgba(255, 255, 255, 0.9);
+    transform: translateY(-4px);
+    /* توهج زجاجي حليبي مكثف ليتميز عن الخلفية الشفافة */
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08), 
+                0 0 15px rgba(255, 255, 255, 0.6), 
+                0 0 25px rgba(255, 255, 255, 0.3);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+.btn-secondary:active {
+    transform: translateY(1px) scale(0.97);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* --- بطاقات الميزات --- */
+.features-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+}
+
+.badge-card {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 12px 20px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.04);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.badge-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.badge-card span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.icon-box {
+    background: #e0e7ff;
+    padding: 6px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.badge-card:hover .icon-box {
+    transform: rotate(10deg) scale(1.1);
+}
+
+/* --- النوافذ التجريدية العائمة --- */
+.floating-card {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    z-index: 1;
+}
+
+.card-left { top: 10%; left: -40px; width: 180px; height: 140px; opacity: 0.85; }
+.card-right { top: 15%; right: -30px; width: 150px; height: 190px; opacity: 0.9; }
+
+.window-header { display: flex; gap: 5px; margin-bottom: 15px; }
+.window-header span { width: 6px; height: 6px; background: rgba(255,255,255,0.6); border-radius: 50%; }
+.purple-block { background: #a78bfa; height: 60px; border-radius: 8px; margin-bottom: 10px; }
+.dummy-lines .line { background: rgba(255, 255, 255, 0.5); height: 6px; border-radius: 4px; margin-bottom: 8px; }
+.line.long { width: 80%; } .line.medium { width: 60%; } .line.short { width: 40%; }
+
+/* تجاوب التصميم مع الجوال */
+@media (max-width: 768px) {
+    .main-title { font-size: 36px; }
+    .navbar { flex-direction: column; gap: 10px; border-radius: 20px; }
+    .nav-links { margin: 10px 0; }
+    .floating-card { display: none; }
+    .features-container { flex-direction: column; gap: 15px; align-items: center; }
+}
